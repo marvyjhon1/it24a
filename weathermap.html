@@ -153,6 +153,9 @@
             alert(error.message);
         }
     }
+    map.on('click', e => {
+        getWeatherByCoordinates(e.latlng.lat, e.latlng.lng);
+    });
 
 </script>
 
