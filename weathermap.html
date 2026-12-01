@@ -7,31 +7,27 @@
     <title>Weather Forecast Application</title>
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
     <style>
-        .forecast-card {
+        body {
+            font-family: Arial;
+            margin: 20px;
+        }
+
+        .container,
+        .forecast-container {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        #map {
+            height: 500px;
             flex: 1;
-            min-width: 150px;
-            padding: 15px;
-            border: 1px solid #ddd;
-            border-radius: 8px;
-            text-align: center;
+            min-width: 300px;
         }
 
-        .forecast-card img {
-            width: 80px;
-        }
-
-        button {
-            padding: 10px 15px;
-            margin: 5px;
-            cursor: pointer;
-        }
-
-        .popup-weather {
-            text-align: center;
-        }
-
-        .popup-weather img {
-            width: 60px;
+        .weather-info {
+            flex: 1;
+            min-width: 250px;
         }
     </style>
 </head>
@@ -59,6 +55,34 @@
     <div id="forecastResult"></div>
 
 </body>
+<style>
+    .forecast-card {
+        flex: 1;
+        min-width: 150px;
+        padding: 15px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        text-align: center;
+    }
+
+    .forecast-card img {
+        width: 80px;
+    }
+
+    button {
+        padding: 10px 15px;
+        margin: 5px;
+        cursor: pointer;
+    }
+
+    .popup-weather {
+        text-align: center;
+    }
+
+    .popup-weather img {
+        width: 60px;
+    }
+</style>
 
 
 
